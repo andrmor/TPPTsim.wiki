@@ -1,1 +1,1 @@
-[Manual](https://github.com/andrmor/TPPTsim/ManualTPPTsim.pdf)
+Please consult the pdf file with the [manual](https://github.com/andrmor/TPPTsim/blob/main/ManualTPPTsim.pdf)
